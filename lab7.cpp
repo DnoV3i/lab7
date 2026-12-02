@@ -1,7 +1,7 @@
-﻿#include <iostream>
+#include <iostream>
 #include <string>
-#include <algorithm>
 using namespace std;
+
 bool Palindrom(const string& text) {
 	string cleaned;
 	for (char c : text) {
@@ -16,7 +16,9 @@ bool Palindrom(const string& text) {
 }
 
 int main() {
-	cout << "Лаба 7\n" << "Вариант 1\n";
+	cout << "Вариант 1\n";
+	string str = "Всем привет!";
 	
+	cout << "Строка:" << str << "\n" << "Палиндром? - " << (Palindrom(str) ? "Да" : "Нет");
 	return 0;
 }
