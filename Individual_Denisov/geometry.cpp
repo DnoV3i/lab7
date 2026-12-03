@@ -19,9 +19,3 @@ double triangleArea(double base, double height) {
     if (base < 0 || height < 0) throw invalid_argument("Основание и высота не могут быть отрицательными");
     return 0.5 * base * height;
 }
-
-double power(double base, int exp) {
-    if (exp == 0) return 1.0;
-    if (exp < 0) return 1.0 / power(base, -exp);
-    return base * power(base, exp - 1);
-}
